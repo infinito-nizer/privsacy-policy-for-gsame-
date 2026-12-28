@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Trap Devil</title>
+  <style>
+    :root {
+      --bg: #f6c244;
+      --surface: #fcf7eb;
+      --ink: #171614;
+      --muted: #524d43;
+      --accent: #e63946;
+      --border: #171614;
+      --badge-bg: #171614;
+      --badge-fg: #f6c244;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #171614;
+        --surface: #23201c;
+        --ink: #f8f2e4;
+        --muted: #c2b8a3;
+        --accent: #ff5a67;
+        --border: #4a4236;
+        --badge-bg: #f6c244;
+        --badge-fg: #171614;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      padding: 24px 16px 48px;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 3px solid var(--border);
+      border-radius: 20px;
+      padding: 32px 28px;
+      box-shadow: 0 8px 0 rgba(23, 22, 20, 0.16);
+    }
+    header {
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 18px;
+      margin-bottom: 24px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--badge-bg);
+      color: var(--badge-fg);
+      font-size: 0.75rem;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 8px;
+      margin-bottom: 10px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 2rem;
+      line-height: 1.15;
+    }
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    h2 {
+      margin: 28px 0 8px;
+      font-size: 1.2rem;
+      color: var(--ink);
+    }
+    p, li { font-size: 0.98rem; }
+    ul { padding-left: 22px; margin: 8px 0; }
+    li { margin-bottom: 6px; }
+    .callout {
+      background: rgba(246, 194, 68, 0.22);
+      border: 2px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin: 18px 0;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.9em;
+      background: rgba(23, 22, 20, 0.08);
+      padding: 1px 5px;
+      border-radius: 4px;
+    }
+    a { color: var(--accent); font-weight: 600; }
+    nav {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 2px dashed var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 0.92rem;
+    }
+    @media (max-width: 520px) {
+      main { padding: 22px 18px; }
+      h1 { font-size: 1.65rem; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <span class="badge">Trap Devil</span>
+      <h1>Privacy Policy</h1>
+      <p class="meta"><strong>Effective Date:</strong> December 28, 2026 &nbsp;&bull;&nbsp; <strong>App Package:</strong> <code>com.aistudio.trapdevil.kxqvmr</code></p>
+    </header>
+
+    <div class="callout">
+      <strong>Short Summary:</strong> Trap Devil works completely offline in its current release. We do <strong>not</strong> require accounts, do <strong>not</strong> collect personal information, do <strong>not</strong> serve ads, and do <strong>not</strong> track you across apps or websites.
+    </div>
+
+    <h2>1. Information We Collect</h2>
+    <p>Trap Devil does <strong>not</strong> collect, transmit, or sell any personally identifiable information (such as your name, email address, phone number, contacts, photos, microphone audio, or precise location). The current version of the app does not include user accounts, advertising SDKs, analytics trackers, or an internet permission.</p>
+
+    <h2>2. Data Stored Locally on Your Device</h2>
+    <p>To save your gameplay progress and settings, Trap Devil stores the following non-personal data strictly on your device using Android <code>SharedPreferences</code> (<code>trap_devil_progress</code>):</p>
+    <ul>
+      <li>Unlocked and completed levels for both modes (<strong>Original</strong> and <strong>Riddles &amp; Numbers</strong>).</li>
+      <li>Total deaths, per-level death counts, best completion times, win streaks, and collected secret stars.</li>
+      <li>Discovered comedic roast entries for the in-game Troll Log.</li>
+      <li>User preferences: sound effects on/off, haptic vibration on/off, control size, and control opacity.</li>
+    </ul>
+    <p>This data stays on your device and is never sent to our servers.</p>
+
+    <h2>3. Android Device Backup</h2>
+    <p>Trap Devil enables Android's standard Auto Backup feature (<code>android:allowBackup="true"</code>). Depending on your device settings, Android may automatically back up your local game progress to your personal Google account backup so you can restore your levels when switching devices. You can manage or disable app backups in your Android system settings.</p>
+
+    <h2>4. Permissions Used</h2>
+    <p>Trap Devil requests only the minimum permission required for gameplay feel:</p>
+    <ul>
+      <li><strong>Vibration (<code>android.permission.VIBRATE</code>):</strong> Used solely for optional haptic feedback when jumping, hitting traps, or tapping buttons. You can disable this anytime in <em>Settings &rarr; Haptics</em>.</li>
+    </ul>
+    <p>Trap Devil does not request camera, microphone, location, contacts, phone, or storage permissions.</p>
+
+    <h2>5. Third-Party Services &amp; Future Features</h2>
+    <p>The current release of Trap Devil contains no third-party advertising networks, analytics services, or in-app purchases. If a future update adds optional features—such as cloud sync, leaderboards, ads, or in-app purchases via Google Play Billing—we will update this Privacy Policy and our Google Play Data Safety disclosures before those features become active.</p>
+
+    <h2>6. Children's Privacy</h2>
+    <p>Because Trap Devil does not collect personal information from any user, we do not knowingly collect personal data from children under 13 (or the minimum age required in your jurisdiction).</p>
+
+    <h2>7. Your Choices &amp; Deleting Your Data</h2>
+    <p>You can permanently erase all locally stored game progress and statistics at any time by doing any of the following:</p>
+    <ul>
+      <li>Opening Trap Devil and selecting <strong>Settings &rarr; Reset Progress</strong>.</li>
+      <li>Clearing the app's storage in your Android device's <strong>Settings &rarr; Apps &rarr; Trap Devil &rarr; Storage</strong>.</li>
+      <li>Uninstalling the app from your device.</li>
+    </ul>
+
+    <h2>8. Changes to This Policy</h2>
+    <p>We may update this Privacy Policy as the app evolves. Any updates will be posted on this page with a revised Effective Date.</p>
+
+    <h2>9. Contact Us</h2>
+    <p>If you have any questions about this Privacy Policy, please contact the developer at:</p>
+    <p><strong>Email:</strong> <a href="mailto:anupms2345@gmail.com">anupms2345@gmail.com</a></p>
+
+    <nav aria-label="Legal navigation">
+      <a href="index.html">&larr; Legal Home</a>
+      <a href="terms-of-use.html">Terms of Use &rarr;</a>
+    </nav>
+  </main>
+</body>
+</html>
